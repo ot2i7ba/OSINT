@@ -14,8 +14,8 @@ Bezieht Daten aus offenen Quellen unter Verwendung von E-Mail-Adresse, Telefonnu
 Findet vertrauliche Informationen anhand von Nutzernamen, Rufnummrt, E-Masil und Anschrift.
 - **[Nexfil](https://github.com/thewhiteh4t/nexfil "Nexfil")** `P` ■■■■□□<br/>
 Prüft 300+ Dienste auf Existenz eines definierten Nutzernamens.
-- **[Usersearch](https://usersearch.org/index.php "Usersearch")** ■■■■■□<br/>
-Durchsucht 600+ Dienste wie soziale Netzwerke, Dating Seiten, Crypto Foren, Chats & Blogs.
+- **[Usersearch](https://usersearch.com/ "Usersearch")** ■■■■■□<br/>
+Recherche zu Nutzernamen, E-Mail-Adressen und Telefonnummern. Einige Nutzernamensuchen sind kostenlos; der vollständige Zugang erfordert ein Konto, Premiumdaten sind kostenpflichtig.
 - **[Maigret](https://github.com/soxoj/maigret "Maigret")** `P` ■■■■■■<br/>
 Sammelt Informationen anhand von Nutzernamen, unterstützt 2500+ Seiten. Auch als [EXE](https://github.com/soxoj/maigret/releases "EXE") für Windows.
 - **[Sherlock](https://github.com/sherlock-project/sherlock "Sherlock")** `P` ■■■■■■<br/>
